@@ -16,7 +16,7 @@
 
 | 工具 | 最新版 | 下载 | 发布页 |
 |---|---|---|---|
-| AutoPacker v1.2.0 | v1.2.0 | [AutoPacker_v1.2.0_multilang.exe](https://github.com/xuanhhx/autopacker/releases/download/v1.2.0/AutoPacker_v1.2.0_multilang.exe) | [releases](https://github.com/xuanhhx/autopacker/releases) |
+| AutoPacker v1.2.1 | v1.2.1 | [AutoPacker_v1.2.1_about_localized.exe](https://github.com/xuanhhx/autopacker/releases/download/v1.2.1/AutoPacker_v1.2.1_about_localized.exe) | [releases](https://github.com/xuanhhx/autopacker/releases) |
 
 > 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
 
